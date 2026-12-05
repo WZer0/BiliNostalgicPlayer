@@ -1,0 +1,8 @@
+-keep class com.rin.bilicacheplayer.io.BiliFileUserService { *; }
+-keep class com.rin.bilicacheplayer.io.ShellMediaBridge { *; }
+-keep class com.rin.bilicacheplayer.io.ShellMediaBridge$* { *; }
+-keep class com.rin.bilicacheplayer.io.IBiliFileService** { *; }
+-keep class dev.jdtech.mpv.** { *; }
+-keep class rikka.shizuku.** { *; }
+-keep class moe.shizuku.** { *; }
+-keepattributes Signature,InnerClasses,EnclosingMethod

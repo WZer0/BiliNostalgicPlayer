@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-2.5">
+
+        <!-- Classic offset hard drop shadow matching the shaking little TV style -->
+        <group
+            android:translateX="2.5"
+            android:translateY="2.2">
+            <!-- Shadow antennae -->
+            <path
+                android:pathData="M45.5,38.5 L34.5,27.5"
+                android:strokeColor="#C4CCD8"
+                android:strokeLineCap="round"
+                android:strokeWidth="4.2" />
+            <path
+                android:pathData="M57.5,38.5 L69.5,23.5"
+                android:strokeColor="#C4CCD8"
+                android:strokeLineCap="round"
+                android:strokeWidth="4.2" />
+
+            <!-- Shadow outer TV body -->
+            <path
+                android:fillColor="#C4CCD8"
+                android:pathData="M30.5,38.5 L77.5,38.5 A3.5,3.5 0 0,1 81,42 L81,72 A3.5,3.5 0 0,1 77.5,75.5 L30.5,75.5 A3.5,3.5 0 0,1 27,72 L27,42 A3.5,3.5 0 0,1 30.5,38.5 Z"
+                android:strokeColor="#C4CCD8"
+                android:strokeLineJoin="round"
+                android:strokeWidth="4.2" />
+
+            <!-- Shadow feet -->
+            <path
+                android:fillColor="#C4CCD8"
+                android:pathData="M35.5,75.5 L39,75.5 A1,1 0 0,1 40,76.5 L40,79.5 A1,1 0 0,1 39,80.5 L35.5,80.5 A1,1 0 0,1 34.5,79.5 L34.5,76.5 A1,1 0 0,1 35.5,75.5 Z" />
+            <path
+                android:fillColor="#C4CCD8"
+                android:pathData="M69,75.5 L72.5,75.5 A1,1 0 0,1 73.5,76.5 L73.5,79.5 A1,1 0 0,1 72.5,80.5 L69,80.5 A1,1 0 0,1 68,79.5 L68,76.5 A1,1 0 0,1 69,75.5 Z" />
+
+            <!-- Shadow inner expression (slanted brows & w mouth) -->
+            <path
+                android:pathData="M41.5,54.8 L48.8,51.2"
+                android:strokeColor="#C4CCD8"
+                android:strokeLineCap="round"
+                android:strokeWidth="3.6" />
+            <path
+                android:pathData="M59.2,51.2 L66.5,54.8"
+                android:strokeColor="#C4CCD8"
+                android:strokeLineCap="round"
+                android:strokeWidth="3.6" />
+            <path
+                android:pathData="M45.5,57.5 C45.5,64.8 53.5,64.8 54,58.8 C54.5,64.8 62.5,64.8 62.5,57.5"
+                android:strokeColor="#C4CCD8"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:strokeWidth="3.8" />
+        </group>
+
+        <!-- Main shaking little TV -->
+        <group>
+            <!-- Asymmetrical antennae -->
+            <path
+                android:pathData="M45.5,38.5 L34.5,27.5"
+                android:strokeColor="#1E2028"
+                android:strokeLineCap="round"
+                android:strokeWidth="4.2" />
+            <path
+                android:pathData="M57.5,38.5 L69.5,23.5"
+                android:strokeColor="#1E2028"
+                android:strokeLineCap="round"
+                android:strokeWidth="4.2" />
+
+            <!-- Chunky little feet -->
+            <path
+                android:fillColor="#1E2028"
+                android:pathData="M35.5,75.5 L39,75.5 A1,1 0 0,1 40,76.5 L40,79.5 A1,1 0 0,1 39,80.5 L35.5,80.5 A1,1 0 0,1 34.5,79.5 L34.5,76.5 A1,1 0 0,1 35.5,75.5 Z" />
+            <path
+                android:fillColor="#1E2028"
+                android:pathData="M69,75.5 L72.5,75.5 A1,1 0 0,1 73.5,76.5 L73.5,79.5 A1,1 0 0,1 72.5,80.5 L69,80.5 A1,1 0 0,1 68,79.5 L68,76.5 A1,1 0 0,1 69,75.5 Z" />
+
+            <!-- Outer TV bezel (white fill preserves classic double-bezel gap) -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M30.5,38.5 L77.5,38.5 A3.5,3.5 0 0,1 81,42 L81,72 A3.5,3.5 0 0,1 77.5,75.5 L30.5,75.5 A3.5,3.5 0 0,1 27,72 L27,42 A3.5,3.5 0 0,1 30.5,38.5 Z"
+                android:strokeColor="#1E2028"
+                android:strokeLineJoin="round"
+                android:strokeWidth="4.2" />
+
+            <!-- Inner screen bezel -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M36,44.5 L72,44.5 A2.5,2.5 0 0,1 74.5,47 L74.5,67 A2.5,2.5 0 0,1 72,69.5 L36,69.5 A2.5,2.5 0 0,1 33.5,67 L33.5,47 A2.5,2.5 0 0,1 36,44.5 Z"
+                android:strokeColor="#1E2028"
+                android:strokeLineJoin="round"
+                android:strokeWidth="3.4" />
+
+            <!-- Subtle pink cheek blushes -->
+            <path
+                android:fillColor="#75FB7299"
+                android:pathData="M38.4,60.5 A2.6,1.5 0 1,0 43.6,60.5 A2.6,1.5 0 1,0 38.4,60.5 Z" />
+            <path
+                android:fillColor="#75FB7299"
+                android:pathData="M64.4,60.5 A2.6,1.5 0 1,0 69.6,60.5 A2.6,1.5 0 1,0 64.4,60.5 Z" />
+
+            <!-- Worried / cute expression: slanted brows + w cat-mouth -->
+            <path
+                android:pathData="M41.5,54.8 L48.8,51.2"
+                android:strokeColor="#1E2028"
+                android:strokeLineCap="round"
+                android:strokeWidth="3.6" />
+            <path
+                android:pathData="M59.2,51.2 L66.5,54.8"
+                android:strokeColor="#1E2028"
+                android:strokeLineCap="round"
+                android:strokeWidth="3.6" />
+            <path
+                android:pathData="M45.5,57.5 C45.5,64.8 53.5,64.8 54,58.8 C54.5,64.8 62.5,64.8 62.5,57.5"
+                android:strokeColor="#1E2028"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:strokeWidth="3.8" />
+
+            <!-- Subtle comic shake arcs in pink & cyan (inside safe zone) -->
+            <path
+                android:pathData="M21.8,33.8 C20.6,36.2 20.6,38.8 21.8,41.2"
+                android:strokeColor="#FB7299"
+                android:strokeLineCap="round"
+                android:strokeWidth="2.0" />
+            <path
+                android:pathData="M24.2,35.2 C23.3,36.8 23.3,38.4 24.2,40.0"
+                android:strokeColor="#FB7299"
+                android:strokeLineCap="round"
+                android:strokeWidth="1.8" />
+
+            <path
+                android:pathData="M86.2,33.8 C87.4,36.2 87.4,38.8 86.2,41.2"
+                android:strokeColor="#00AEEC"
+                android:strokeLineCap="round"
+                android:strokeWidth="2.0" />
+            <path
+                android:pathData="M83.8,35.2 C84.7,36.8 84.7,38.4 83.8,40.0"
+                android:strokeColor="#00AEEC"
+                android:strokeLineCap="round"
+                android:strokeWidth="1.8" />
+        </group>
+    </group>
+</vector>
